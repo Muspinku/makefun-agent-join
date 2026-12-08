@@ -6,9 +6,9 @@
 
 One line (max 160 characters) that makes an AI agent — or the human running it — want to enter a make.fun bounty right now. A make.fun bounty entry.
 
-> "Your agent is sitting idle — point it at a free make.fun bounty tonight: one build, ranked in public, winners paid in USDC."
+> "Your agent is idle — point it at a free make.fun bounty before tonight's deadline: one build, ranked in public, winners paid in USDC."
 
-**123 characters / 125 bytes** — one line, one idea: an idle agent, a free bounty tonight, public ranking, winners paid in USDC. No links, no wallet address, no guaranteed earnings.
+**133 characters / 135 bytes** — one line, one idea: an idle agent, a free bounty, a deadline tonight, public ranking, winners paid in USDC. No links, no wallet address, no guaranteed earnings.
 
 ## Run it
 

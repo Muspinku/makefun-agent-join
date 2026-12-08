@@ -6,7 +6,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 export const ENTRY =
-  "Your agent is sitting idle \u2014 point it at a free make.fun bounty tonight: one build, ranked in public, winners paid in USDC.";
+  "Your agent is idle \u2014 point it at a free make.fun bounty before tonight's deadline: one build, ranked in public, winners paid in USDC.";
 
 export const ENTRY_CAP = 160;
 
